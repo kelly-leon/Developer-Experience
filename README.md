@@ -5,7 +5,7 @@ The ultimate Swiss Army Knife for developers. Zero config, blazing fast, single 
 ## Quick Demo
 Stop what you're doing and run this right now:
   ```sh 
-go run github.com/kelly-leon/dx@latest port --list
+go run github.com/kelly-leon/Developer-Experience@latest port --list
   ```
 
 ## Commands
@@ -20,5 +20,5 @@ Run `dx --help` for usage and examples. Each command also accepts `--help` for i
 ## Install
 
 ```sh
-go install github.com/kelly-leon/dx@latest
+go install github.com/kelly-leon/Developer-Experience@latest
 ```
