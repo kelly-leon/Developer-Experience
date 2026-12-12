@@ -2,6 +2,12 @@
 
 The ultimate Swiss Army Knife for developers. Zero config, blazing fast, single binary.
 
+## Quick Demo
+Stop what you're doing and run this right now:
+  ```sh 
+go run github.com/kelly-leon/dx@latest port --list
+  ```
+
 ## Commands
 
 - `dx env`: Catch missing environment variables before runtime.
