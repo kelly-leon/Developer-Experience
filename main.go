@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/kelly-leon/dx/internal/deadlinks"
-	"github.com/kelly-leon/dx/internal/envcheck"
-	"github.com/kelly-leon/dx/internal/gitignore"
-	"github.com/kelly-leon/dx/internal/portkill"
+	"github.com/kelly-leon/Developer-Experience/internal/deadlinks"
+	"github.com/kelly-leon/Developer-Experience/internal/envcheck"
+	"github.com/kelly-leon/Developer-Experience/internal/gitignore"
+	"github.com/kelly-leon/Developer-Experience/internal/portkill"
 )
 
 func printHelp() {
