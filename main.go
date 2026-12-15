@@ -7,13 +7,14 @@ import (
 	"github.com/kelly-leon/Developer-Experience/internal/deadlinks"
 	"github.com/kelly-leon/Developer-Experience/internal/envcheck"
 	"github.com/kelly-leon/Developer-Experience/internal/gitignore"
+	"github.com/kelly-leon/Developer-Experience/internal/migsafe"
 	"github.com/kelly-leon/Developer-Experience/internal/portkill"
 )
 
 func printHelp() {
 	fmt.Println(`🚀 dx — Developer Experience CLI
 
-  One small command line. Four useful developer tools.
+  One small command line. Five useful developer tools.
 
   USAGE
     dx <command> [arguments]
@@ -23,6 +24,7 @@ func printHelp() {
     port      Find and kill processes by port, PID, or name
     links     Find dead links in Markdown documentation
     ignore    Generate or update a .gitignore file
+    mig / migsafe   Catch dangerous SQL migrations before production (migsafe)
 
   EXAMPLES
     dx env --ci
@@ -30,6 +32,7 @@ func printHelp() {
     dx port --list
     dx links --root ./docs
     dx ignore --update
+    dx mig --root ./migrations --ci
 
   Run "dx <command> --help" for command-specific options.`)
 }
@@ -50,6 +53,8 @@ func run(args []string) int {
 		return deadlinks.Run(cmdArgs)
 	case "ignore":
 		return gitignore.Run(cmdArgs)
+	case "mig", "migsafe":
+		return migsafe.Run(cmdArgs)
 	case "--help", "-h", "help":
 		printHelp()
 		return 0

@@ -14,6 +14,11 @@ go run github.com/kelly-leon/Developer-Experience@latest port --list
 - `dx port`: Find and kill processes hogging local development ports.
 - `dx links`: Find dead links in your Markdown docs.
 - `dx ignore`: Generate or update `.gitignore` files.
+- `dx mig`: Catch dangerous SQL migrations before production.
+
+```sh
+dx mig --root ./migrations --ci
+```
 
 Run `dx --help` for usage and examples. Each command also accepts `--help` for its options.
 
